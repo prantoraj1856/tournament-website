@@ -1,5 +1,10 @@
-# tournament-website
-A web-based platform for hosting and managing Free Fire tournaments.An online tournament website for gaming competitions (registration, matches &amp; results).”
-This is a skill-based Free Fire tournament.
-No gambling or betting involved.
-Players compete using skill only.Free Fire online tournament website – match info, registration & results.
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Website</title>
+</head>
+<body>
+  <h1>স্বাগতম আমার ওয়েবসাইটে</h1>
+  <p>এই ওয়েবসাইটটি আমি নিজে বানিয়েছি 😎</p>
+</body>
+</html>
